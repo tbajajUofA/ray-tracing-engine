@@ -1,0 +1,82 @@
+--------------------------------------------------------------------------------
+START
+--------------------------------------------------------------------------------
+Check script passed. Marking on 50%-100%
+--------------------------------------------------------------------------------
+Marking makefile
+Testing MS1_assg
+MS1 works correctly
+Testing MS2_assg
+PPMCMP: 0.0
+MS2 works correctly
+Testing FS_assg
+PPMCMP: 15.260000228881836
+FS incorrect output
+All executables were created (regardless of functionality)
+
+
+Marking 'FS'...
+Searching for test cases for: FS
+10 test cases found for 'FS' in '~/markcases'
+'assg_FS' compiled successfully.
+
+Testing using '~/markcases/18_input.txt'...
+Error: 'assg_FS' timed out.
+
+Testing using '~/markcases/19_input.txt'...
+PPMCMP: 7.819836616516113
+Retrying to try to account for environment differences
+PPMCMP: 7.819836616516113
+Error: output is incorrect:
+
+Testing using '~/markcases/15_input.txt'...
+PPMCMP: 1.7212774753570557
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/14_input.txt'...
+PPMCMP: 0.5767772197723389
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/16_input.txt'...
+PPMCMP: 1.6310451030731201
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/110_input.txt'...
+PPMCMP: 0.981198251247406
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/11_input.txt'...
+PPMCMP: 1.2361888885498047
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/111_input.txt'...
+PPMCMP: 11.099678039550781
+Retrying to try to account for environment differences
+PPMCMP: 11.099678039550781
+Error: output is incorrect:
+
+Testing using '~/markcases/13_input.txt'...
+PPMCMP: 1.0391496419906616
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/12_input.txt'...
+PPMCMP: 0.8030107617378235
+Success: output is correct
+No memory leaks
+Giving full marks
+--------------------------------------------------------------------------------
+END: Final grade: 10/14 = 85%
+--------------------------------------------------------------------------------
+
